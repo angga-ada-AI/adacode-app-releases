@@ -1,10 +1,5 @@
 # adaCODE App — Rilis
 
-Repo ini **hanya berisi installer** adaCODE App. Tidak ada source code di sini.
-
-Source code ada di repo privat `adacode-microservices`; installer di sini
-diterbitkan otomatis oleh alur `build-app.yml` di repo tersebut — tidak
-di-upload manual.
 
 ## Unduh
 
